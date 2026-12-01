@@ -7,7 +7,7 @@ export default function Footer() {
         <div>
           <p className="font-display text-2xl font-bold tracking-[0.12em]">{site.name.toUpperCase()}<span className="text-accent">.</span></p>
           <p className="mt-2 text-mist-dim">{site.role}</p>
-          <p className="mt-6 max-w-xs font-display text-lg">« Créer des expériences numériques avec curiosité et code. »</p>
+          <p className="mt-6 max-w-xs font-display text-lg">« Des outils simples qui vous ramènent des clients. »</p>
         </div>
         <ul className="flex flex-wrap gap-x-8 gap-y-3 font-display">
           <li><a className="link-line hover:text-accent" href={site.facebook} target="_blank" rel="noreferrer">Facebook</a></li>

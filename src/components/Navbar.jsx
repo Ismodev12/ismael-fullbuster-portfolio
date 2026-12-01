@@ -25,10 +25,11 @@ export default function Navbar() {
           <a href="#top" className="flex items-center gap-2.5 pl-3 font-display text-base font-bold tracking-tight md:px-10 md:text-xl" onClick={() => setOpen(false)}>
             <Spark className="h-5 w-5 text-accent md:h-6 md:w-6" />{site.name}
           </a>
-          <ul className="hidden items-center justify-around text-sm text-mist md:flex">
+          <ul className="hidden items-center justify-around gap-4 text-sm text-mist md:flex">
             {navLinks.slice(2).map((l) => (
-              <li key={l.href}><a href={l.href} className="link-line transition-colors hover:text-accent">{l.label}</a></li>
+              <li key={l.href} className="hidden lg:block"><a href={l.href} className="link-line transition-colors hover:text-accent">{l.label}</a></li>
             ))}
+            <li><a href="#audit" className="inline-flex items-center gap-1.5 whitespace-nowrap rounded-full bg-accent px-4 py-2 font-display font-medium text-ink transition-colors hover:bg-bone">Audit gratuit <Arrow className="h-4 w-4" /></a></li>
           </ul>
           <button
             type="button" aria-label={open ? "Fermer le menu" : "Ouvrir le menu"} aria-expanded={open}
@@ -60,7 +61,7 @@ export default function Navbar() {
           ))}
         </ul>
         <div>
-          <a href="#contact" onClick={() => setOpen(false)} className="btn w-full bg-accent text-ink">Discutons <Arrow /></a>
+          <a href="#contact" onClick={() => setOpen(false)} className="btn w-full bg-accent text-ink">Demander un devis gratuit <Arrow /></a>
           <p className="mt-5 text-center text-sm text-mist-dim">{site.email}</p>
         </div>
       </div>

@@ -6,9 +6,9 @@ export default function About() {
     <section id="about" className="shell py-24 sm:py-32">
       <Reveal className="eyebrow text-accent">( À propos )</Reveal>
       <Reveal as="h2" delay={80} className="mt-8 font-display text-mega font-bold">
-        Curieux.<br />
-        <span className="lg:pl-[12%]">Créatif.</span><br />
-        <span className="text-accent">En constante<br className="sm:hidden" /> évolution.</span>
+        Concret.<br />
+        <span className="lg:pl-[12%]">Proche.</span><br />
+        <span className="text-accent">Orienté<br className="sm:hidden" /> résultats.</span>
       </Reveal>
 
       <div className="mt-16 grid gap-14 lg:mt-20 lg:grid-cols-12 lg:gap-10">
@@ -21,8 +21,8 @@ export default function About() {
 
         <div className="lg:col-span-6 lg:col-start-6 lg:pt-10">
           <Reveal className="font-display text-2xl leading-snug tracking-tight sm:text-3xl sm:leading-[1.25]">
-            Je suis Ismael Fullbuster, développeur web full-stack JavaScript, passionné par la création d’expériences numériques modernes.{" "}
-            <span className="text-mist-dim">J’aime apprendre, expérimenter et transformer des problèmes complexes en interfaces simples et intuitives.</span>
+            Je suis Ismael Fullbuster. J’aide les entrepreneurs, artisans et commerces à trouver des clients en ligne : site, tunnel de vente Systeme.io et référencement Google.{" "}
+            <span className="text-mist-dim">Développeur de formation, je construis moi-même vos outils, et je vous les explique simplement pour que vous restiez maître de votre activité.</span>
           </Reveal>
           <dl className="mt-16 grid grid-cols-1 sm:grid-cols-2">
             {aboutFacts.map((f, i) => (

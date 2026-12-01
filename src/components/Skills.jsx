@@ -12,7 +12,7 @@ export default function Skills() {
               <h2 className="mt-8 font-display text-title font-bold">Mes outils<br />du <span className="mark">quotidien.</span></h2>
             </Reveal>
             <Reveal delay={120} className="text-lg leading-relaxed text-moss lg:col-span-4">
-              Trois technologies au cœur de mon travail, entourées d’un socle solide que je continue de renforcer projet après projet.
+              Le code pour construire, Systeme.io pour vendre, les outils de Google pour être trouvé : tout ce qu’il faut pour vous ramener des clients.
             </Reveal>
           </div>
 
@@ -37,7 +37,7 @@ export default function Skills() {
           </ul>
 
           {/* Catégories */}
-          <div className="mt-16 grid gap-6 sm:mt-20 lg:grid-cols-3">
+          <div className="mt-16 grid gap-6 sm:mt-20 md:grid-cols-2">
             {skillGroups.map((g, i) => (
               <Reveal key={g.title} delay={i * 100}>
                 {/* Au survol : la boîte se remplit de vert depuis un coin, se soulève,
@@ -65,7 +65,7 @@ export default function Skills() {
               </Reveal>
             ))}
           </div>
-          <Reveal className="mt-10 flex items-center gap-3 text-sm text-moss-dim"><Arrow className="h-4 w-4 rotate-90" />Toujours en train d’apprendre — la liste s’allonge.</Reveal>
+          <Reveal className="mt-10 flex items-center gap-3 text-sm text-moss-dim"><Arrow className="h-4 w-4 rotate-90" />Et le bon outil pour chaque projet, choisi pour votre résultat.</Reveal>
         </div>
       </div>
     </section>

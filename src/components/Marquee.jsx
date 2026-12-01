@@ -1,7 +1,7 @@
 import { Spark } from "./ui.jsx";
 
 // Contenu de la bande — modifiez librement.
-const items = ["React.js", "Node.js", "Express.js", "JavaScript", "Tailwind CSS", "MySQL", "REST API", "Git", "Figma"];
+const items = ["Sites web", "Tunnels Systeme.io", "Référencement Google", "Applications web", "Pages qui convertissent", "React · Node.js"];
 
 /* Bande défilante unique, légèrement inclinée, juste après la Hero. */
 export default function Marquee() {

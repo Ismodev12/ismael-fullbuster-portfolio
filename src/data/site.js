@@ -1,7 +1,7 @@
 // Informations personnelles — tout se modifie ici.
 export const site = {
   name: "Ismael Fullbuster",
-  role: "Développeur web full-stack JS",
+  role: "Sites web · Tunnels de vente · Référencement Google",
   email: "salifoukayodeism@gmail.com",
   facebook: "https://www.facebook.com/ismael.fullbuster",
   github: "https://github.com/Ismodev12",
@@ -11,6 +11,9 @@ export const site = {
   // 1. Créez une clé gratuite sur https://web3forms.com avec l'adresse qui doit recevoir les alertes.
   // 2. Collez-la ci-dessous. Clé vide = notifications désactivées.
   visitNotification: { accessKey: "" },
+  // Réception directe des demandes (formulaire de contact + audit gratuit), via Web3Forms aussi.
+  // Même clé que ci-dessus possible. Clé vide = le formulaire ouvre la messagerie du visiteur (moins fiable).
+  leads: { accessKey: "" },
   images: {
     // Portrait détouré (fond transparent : PNG ou WebP).
     hero: "/assets/images/hero/ismael-hero.webp",
@@ -19,29 +22,29 @@ export const site = {
 };
 
 export const navLinks = [
-  { label: "À propos", href: "#about" },
+  { label: "Services", href: "#services" },
   { label: "Projets", href: "#projects" },
-  { label: "Compétences", href: "#skills" },
+  { label: "Tarifs", href: "#tarifs" },
   { label: "Contact", href: "#contact" },
 ];
 
 export const stats = [
-  { value: "06", label: "Projets réalisés" },
-  { value: "03", label: "Technologies principales" },
-  { value: "15+", label: "Interfaces conçues" },
-  { value: "100%", label: "Passion du développement" },
+  { value: "06", label: "Sites livrés et en ligne" },
+  { value: "02", label: "Pays : France et Bénin" },
+  { value: "48h", label: "Pour vous répondre" },
+  { value: "100%", label: "Du site à votre nom" },
 ];
 
 export const aboutFacts = [
-  { label: "Basé en", value: "Afrique de l’Ouest" },
-  { label: "Rôle", value: "Développeur full-stack JS" },
-  { label: "Spécialité", value: "React · Node.js · Express" },
-  { label: "Approche", value: "Simple · Utile · Élégant" },
+  { label: "Basé au", value: "Bénin · clients en France et en Afrique" },
+  { label: "Ce que je fais", value: "Sites, tunnels de vente et référencement" },
+  { label: "Mon objectif", value: "Transformer vos visiteurs en clients" },
+  { label: "Approche", value: "Simple · Utile · Mesurable" },
 ];
 
 export const process = [
   { n: "01", title: "Découvrir", text: "Comprendre votre activité, vos objectifs et vos clients." },
   { n: "02", title: "Concevoir", text: "Dessiner une expérience claire et la valider avec vous." },
-  { n: "03", title: "Développer", text: "Construire le site, avec des démos régulières." },
-  { n: "04", title: "Lancer", text: "Tester, mettre en ligne et vous former à la prise en main." },
+  { n: "03", title: "Développer", text: "Construire votre site, votre tunnel ou votre référencement, avec des démos régulières." },
+  { n: "04", title: "Lancer", text: "Tester, mettre en ligne, vous former, puis suivre vos résultats." },
 ];

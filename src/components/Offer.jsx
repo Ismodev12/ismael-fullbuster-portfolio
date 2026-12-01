@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { offer } from "../data/clientContent.js";
-import { site } from "../data/site.js";
+import { sendLead, whatsappLink } from "../lib/sendLead.js";
 import { Arrow, Reveal, Spark } from "./ui.jsx";
 
 // Exemple de retour d'audit (illustratif) affiché à droite.
@@ -30,10 +30,17 @@ export default function Offer() {
     return () => io.disconnect();
   }, []);
 
-  const submit = (e) => {
+  const [contact, setContact] = useState("");
+  const [status, setStatus] = useState("idle"); // idle | sending | sent | mailto | error
+
+  const submit = async (e) => {
     e.preventDefault();
-    const body = `Bonjour ${site.name.split(" ")[0]},\n\nPourriez-vous regarder ceci et me dire ce que vous corrigeriez en priorité ?\n\n${value}\n\nMerci !`;
-    window.location.href = `mailto:${site.email}?subject=${encodeURIComponent("Demande d’audit gratuit")}&body=${encodeURIComponent(body)}`;
+    setStatus("sending");
+    setStatus(await sendLead({
+      subject: `Demande d’audit gratuit — ${value}`,
+      replyTo: contact,
+      fields: { "Site ou activité": value, "Me répondre à": contact, "Demande": "Audit gratuit : les 3 priorités à corriger" },
+    }));
   };
 
   return (
@@ -54,18 +61,41 @@ export default function Offer() {
             </h2>
             <p className="mt-6 max-w-lg text-lg leading-relaxed text-mist">{offer.text}</p>
 
-            <form onSubmit={submit} className="mt-10 flex max-w-xl flex-col gap-2 rounded-[1.75rem] border border-bone/15 bg-ink/80 p-2 backdrop-blur transition-colors focus-within:border-accent sm:flex-row sm:rounded-full">
-              <label htmlFor="audit-site" className="sr-only">Adresse de votre site ou votre activité</label>
-              <input
-                id="audit-site" required value={value} onChange={(e) => setValue(e.target.value)}
-                placeholder="votre-site.com ou votre activité"
-                className="min-w-0 flex-1 rounded-full bg-transparent px-5 py-3.5 text-bone outline-none placeholder:text-mist-dim focus-visible:outline-none"
-              />
-              <button type="submit" className="group flex items-center justify-center gap-2 rounded-full bg-accent py-3 pl-6 pr-3 font-display font-medium text-ink transition-colors hover:bg-bone">
-                Demander mon audit
-                <span className="grid h-9 w-9 place-items-center rounded-full bg-ink text-accent transition-transform duration-500 group-hover:rotate-45"><Arrow className="h-4 w-4" /></span>
-              </button>
-            </form>
+            {status === "sent" ? (
+              <div role="status" className="mt-10 flex max-w-xl items-start gap-4 rounded-[1.75rem] border border-accent/40 bg-accent/10 p-6">
+                <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-accent font-bold text-ink">✓</span>
+                <p className="text-bone">
+                  <span className="block font-display text-lg font-bold">Demande reçue !</span>
+                  <span className="text-mist">J’étudie « {value} » et je vous envoie mes 3 priorités sous 48 h.</span>
+                </p>
+              </div>
+            ) : (
+              <form onSubmit={submit} className="mt-10 flex max-w-xl flex-col gap-2 rounded-[1.75rem] border border-bone/15 bg-ink/80 p-2 backdrop-blur transition-colors focus-within:border-accent">
+                <label htmlFor="audit-site" className="sr-only">Adresse de votre site ou votre activité</label>
+                <input
+                  id="audit-site" required value={value} onChange={(e) => setValue(e.target.value)}
+                  placeholder="votre-site.com ou votre activité"
+                  className="min-w-0 rounded-full bg-transparent px-5 py-3.5 text-bone outline-none placeholder:text-mist-dim focus-visible:outline-none"
+                />
+                <div className="flex flex-col gap-2 border-t border-bone/10 pt-2 sm:flex-row">
+                  <label htmlFor="audit-contact" className="sr-only">Votre e-mail ou numéro WhatsApp</label>
+                  <input
+                    id="audit-contact" required value={contact} onChange={(e) => setContact(e.target.value)}
+                    placeholder="Votre e-mail ou WhatsApp"
+                    className="min-w-0 flex-1 rounded-full bg-transparent px-5 py-3.5 text-bone outline-none placeholder:text-mist-dim focus-visible:outline-none"
+                  />
+                  <button type="submit" disabled={status === "sending"} className="group flex items-center justify-center gap-2 rounded-full bg-accent py-3 pl-6 pr-3 font-display font-medium text-ink transition-colors hover:bg-bone disabled:opacity-60">
+                    {status === "sending" ? "Envoi…" : "Demander mon audit"}
+                    <span className="grid h-9 w-9 place-items-center rounded-full bg-ink text-accent transition-transform duration-500 group-hover:rotate-45"><Arrow className="h-4 w-4" /></span>
+                  </button>
+                </div>
+              </form>
+            )}
+            {status === "error" && (
+              <p className="mt-3 text-sm text-mist" aria-live="polite">
+                L’envoi n’a pas abouti. <a className="text-accent underline" href={whatsappLink(`Bonjour Ismael, je voudrais un audit gratuit pour : ${value}`)} target="_blank" rel="noreferrer">Demandez-le sur WhatsApp</a>.
+              </p>
+            )}
 
             <ul className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-mist">
               {offer.perks.map((p) => (

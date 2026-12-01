@@ -27,12 +27,9 @@ Si les photos n'ont pas été téléchargées (pas de connexion) : `npm run imag
 Remplacez simplement les fichiers en gardant le même nom :
 
 ```
-public/assets/images/hero/batista-hero.jpg       (portrait, idéalement 4:5)
-public/assets/images/about/batista-about.jpg
-public/assets/images/projects/nova-shop.jpg
-public/assets/images/projects/carely.jpg
-public/assets/images/projects/urgensia.jpg
-public/assets/images/projects/delibar.jpg
+public/assets/images/hero/ismael-hero.webp       (portrait détouré, fond transparent)
+public/assets/images/about/ismael-about.jpg
+public/assets/images/projects/*.jpg              (une capture par projet, voir src/data/projects.js)
 public/assets/icons/*.svg                        (Simple Icons + Lucide)
 ```
 

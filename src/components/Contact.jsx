@@ -10,12 +10,12 @@ export default function Contact() {
         <div className="shell relative">
           <Reveal className="eyebrow">( Contact )</Reveal>
           <Reveal as="h2" delay={80} className="mt-8 font-display text-mega font-bold">
-            Une idée<br />en tête ?<br /><span className="mark">Construisons-la.</span>
+            Parlons de<br />votre projet.<br /><span className="mark">Devis gratuit.</span>
           </Reveal>
           <div className="mt-14 grid items-start gap-12 lg:mt-16 lg:grid-cols-12">
             <Reveal className="lg:col-span-5">
               <p className="text-xl leading-relaxed text-moss sm:text-2xl">
-                Un site à créer, à refaire, ou juste une idée ? Décrivez-moi votre projet : je vous réponds avec mes questions, des pistes concrètes et un devis gratuit. Je reste aussi ouvert aux collaborations et aux opportunités.
+                Un site à créer, à refaire, ou juste une idée ? Décrivez-moi votre activité et ce que vous attendez de votre site : sous 48 h, je vous réponds avec mes questions, des pistes concrètes et un devis gratuit, sans engagement.
               </p>
               <ul className="mt-10 flex flex-wrap gap-x-8 gap-y-3 font-display text-lg font-medium">
                 <li><a className="link-line break-all" href={`mailto:${site.email}`}>{site.email}</a></li>

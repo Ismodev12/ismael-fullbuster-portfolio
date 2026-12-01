@@ -104,8 +104,17 @@ export default function ProjectCard({ project: p, index, total }) {
         </div>
         <Title text={p.name} />
         <p className={`pj-fade mt-5 max-w-md text-lg leading-relaxed [--fd:450ms] ${t.muted}`}>{p.description}</p>
-        <ul className="pj-fade mt-7 flex flex-wrap gap-2 [--fd:550ms]">
-          {p.stack.map((s) => <li key={s} className={`rounded-full border px-3.5 py-1.5 text-sm ${t.line}`}>{s}</li>)}
+        {p.wins?.length > 0 && (
+          <ul className="pj-fade mt-7 space-y-2.5 [--fd:550ms]" aria-label="Ce que le site apporte">
+            {p.wins.map((w) => (
+              <li key={w} className="flex items-center gap-3 font-display text-base font-medium">
+                <span className={`grid h-6 w-6 shrink-0 place-items-center rounded-full text-xs font-bold ${t.pill}`}>✓</span>{w}
+              </li>
+            ))}
+          </ul>
+        )}
+        <ul className="pj-fade mt-6 flex flex-wrap gap-2 [--fd:600ms]">
+          {p.stack.map((s) => <li key={s} className={`rounded-full border px-3 py-1 text-xs ${t.line} ${t.muted}`}>{s}</li>)}
         </ul>
         <a
           href={p.link} {...ext(p.link)}

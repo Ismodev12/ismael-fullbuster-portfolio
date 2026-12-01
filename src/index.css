@@ -91,3 +91,7 @@ html[data-stage="closed"] #top [data-reveal] {
   header { transition: none; }
   *, *::before, *::after { animation: none !important; }
 }
+
+/* Changement de devise dans la section Tarifs : le prix réapparaît en glissant. */
+@keyframes price-in { from { opacity: 0; transform: translateY(0.35em); filter: blur(4px); } to { opacity: 1; transform: none; filter: none; } }
+@media (prefers-reduced-motion: reduce) { [class*="animate-[price-in"] { animation: none !important; } }

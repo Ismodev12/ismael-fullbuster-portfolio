@@ -2,6 +2,12 @@ import { site } from "../data/site.js";
 import { coreSkills } from "../data/skills.js";
 import { Arrow, Icon, Reveal, Spark } from "./ui.jsx";
 
+const heroServices = [
+  { name: "Site web", icon: "/assets/icons/service-site.svg" },
+  { name: "Tunnel de vente Systeme.io", icon: "/assets/icons/funnel.svg" },
+  { name: "Référencement Google", icon: "/assets/icons/search-console.svg" },
+];
+
 // Effet de profondeur : chaque calque se décale selon la position du curseur (--mx / --my, de -1 à 1).
 const layer = "transition-transform duration-500 ease-out will-change-transform";
 const depth = (px) => ({ transform: `translate3d(calc(var(--mx) * ${px}px), calc(var(--my) * ${px}px), 0)` });
@@ -28,8 +34,8 @@ export default function Hero() {
               <path d="M4 30 30 8M22 36 54 14M44 38l12-8" />
             </svg></Reveal>
             <h1 className="font-display text-[clamp(2.1rem,min(5.2vw,9.6svh),5.75rem)] font-bold leading-[1.12] tracking-[-0.03em]">
-              <Reveal as="span" delay={450} className="block sm:inline-block">Transformer les idées</Reveal><br className="hidden sm:block" />{" "}
-              <Reveal as="span" delay={800} className="block sm:inline-block">en expériences web</Reveal>
+              <Reveal as="span" delay={450} className="block sm:inline-block">Des sites qui vous</Reveal><br className="hidden sm:block" />{" "}
+              <Reveal as="span" delay={800} className="block sm:inline-block">ramènent des <span className="mark">clients</span></Reveal>
             </h1>
           </div>
 
@@ -40,10 +46,11 @@ export default function Hero() {
                 <path d="M4 22 20 6M16 26 36 10" />
               </svg>
               <p className="mx-auto max-w-[21rem] text-base leading-[1.8] text-moss lg:mx-0 lg:text-lg">
-                Du design à l’intégration, je conçois des interfaces modernes et des applications web
-                performantes avec React.js, Node.js et Express.js. Créons quelque chose d’utile ensemble.
+                Site web, application, tunnel de vente Systeme.io et référencement Google :
+                tout ce qui transforme vos visiteurs en clients, chez un seul interlocuteur.
+                Vous ne vous dispersez plus.
               </p>
-              <a href="#about" className="btn mt-9 whitespace-nowrap border border-ink/40 !px-7 !py-3 !text-sm hover:border-ink hover:bg-ink hover:text-bone lg:!text-base">Découvrir mon profil</a>
+              <a href="#projects" className="btn mt-9 whitespace-nowrap border border-ink/40 !px-7 !py-3 !text-sm hover:border-ink hover:bg-ink hover:text-bone lg:!text-base">Voir mes réalisations</a>
             </Reveal>
 
             {/* Survol du portrait :
@@ -89,25 +96,25 @@ export default function Hero() {
               </div>
               <div className="absolute bottom-8 left-1/2 w-max -translate-x-1/2">
               <Reveal delay={2500} className="flex flex-nowrap items-center gap-3 whitespace-nowrap sm:gap-5">
-                <a href="#projects" className="btn group !gap-2 bg-accent !px-6 !py-3.5 !text-sm text-ink shadow-xl hover:bg-bone lg:!text-base">
-                  Voir mes projets <Arrow className="h-4 w-4 transition-transform duration-300 group-hover:rotate-45" />
+                <a href="#audit" className="btn group !gap-2 bg-accent !px-6 !py-3.5 !text-sm text-ink shadow-xl hover:bg-bone lg:!text-base">
+                  Audit gratuit <Arrow className="h-4 w-4 transition-transform duration-300 group-hover:rotate-45" />
                 </a>
-                <a href="#contact" className="btn border border-bone/20 bg-ink !px-6 !py-3.5 !text-sm text-bone shadow-xl hover:bg-bone hover:text-ink lg:!text-base">Collaborons</a>
+                <a href="#contact" className="btn border border-bone/20 bg-ink !px-6 !py-3.5 !text-sm text-bone shadow-xl hover:bg-bone hover:text-ink lg:!text-base">Demander un devis</a>
               </Reveal>
               </div>
             </Reveal>
 
             <Reveal delay={2150} className="relative z-10 flex flex-col items-center text-center lg:items-end lg:self-center lg:pb-10 lg:text-right">
-              {/* Les trois technologies principales, à la place d'une note non vérifiable */}
-              <ul className="flex gap-2" aria-label="Technologies principales">
-                {coreSkills.map((sk) => (
+              {/* Les trois services : site, tunnel de vente, référencement */}
+              <ul className="flex gap-2" aria-label="Services">
+                {heroServices.map((sk) => (
                   <li key={sk.name} title={sk.name} className="grid h-11 w-11 place-items-center rounded-full bg-ink text-accent">
                     <Icon src={sk.icon} className="h-5 w-5" /><span className="sr-only">{sk.name}</span>
                   </li>
                 ))}
               </ul>
-              <p className="mt-5 whitespace-nowrap font-display text-4xl font-bold leading-none tracking-tight xl:text-5xl">Full-stack</p>
-              <p className="mt-3 text-base text-moss-dim lg:text-lg">React · Node.js · Express</p>
+              <p className="mt-5 whitespace-nowrap font-display text-4xl font-bold leading-none tracking-tight xl:text-5xl">Devis en 48 h</p>
+              <p className="mt-3 text-base text-moss-dim lg:text-lg">Gratuit · Sans engagement</p>
             </Reveal>
           </div>
         </div>

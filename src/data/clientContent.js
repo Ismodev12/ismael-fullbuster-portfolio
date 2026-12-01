@@ -30,11 +30,11 @@ export const problems = [
 export const faq = [
   {
     q: "Combien coûte un site ?",
-    a: "Cela dépend de ce dont vous avez besoin : un site vitrine de quelques pages n’a pas le même prix qu’une boutique en ligne ou une application sur mesure. Après un premier échange, je vous envoie un devis détaillé et gratuit, avec ce qui est inclus et ce qui ne l’est pas.",
+    a: "Mes formules démarrent à 250 000 FCFA au Bénin et à 590 € en France pour un site vitrine (voir la section Tarifs). Le prix final dépend du nombre de pages et des fonctionnalités : après un premier échange, je vous envoie un devis détaillé et gratuit, avec ce qui est inclus et ce qui ne l’est pas.",
   },
   {
     q: "En combien de temps mon site sera-t-il en ligne ?",
-    a: "Le délai est fixé ensemble dans le devis, selon la taille du projet. Vous voyez le site avancer à chaque étape grâce à des démos régulières : pas de surprise à la livraison.",
+    a: "Comptez 1 à 2 semaines pour un site vitrine simple, 2 à 3 semaines pour un site plus complet. Le délai exact est fixé dans le devis, et vous voyez le site avancer à chaque étape grâce à des démos régulières : pas de surprise à la livraison.",
   },
   {
     q: "À qui appartiendront le site et le nom de domaine ?",
@@ -47,6 +47,22 @@ export const faq = [
   {
     q: "Faut-il vraiment refaire mon site actuel ?",
     a: "Pas forcément. Parfois quelques corrections suffisent. Envoyez-moi l’adresse de votre site : je vous dis honnêtement s’il vaut mieux l’améliorer ou le refaire.",
+  },
+  {
+    q: "Qu’est-ce qu’un tunnel de vente Systeme.io ?",
+    a: "Une suite de pages qui mène le visiteur pas à pas : il découvre votre offre, laisse son e-mail, reçoit des relances automatiques, puis achète. Systeme.io réunit les pages, les e-mails et le paiement dans un seul outil, simple à gérer et peu coûteux. Idéal pour vendre une formation, un coaching, un produit ou pour récolter des contacts.",
+  },
+  {
+    q: "En combien de temps le référencement donne-t-il des résultats ?",
+    a: "Les premiers effets sur Google Maps arrivent souvent en 1 à 3 mois. Pour Google classique, comptez 3 à 6 mois pour des résultats solides. Personne ne peut honnêtement garantir la première place : je m’engage sur le travail fourni et je vous montre chaque mois l’évolution de vos positions.",
+  },
+  {
+    q: "Pourquoi tout confier à une seule personne ?",
+    a: "Parce que le site, le tunnel et le référencement doivent travailler ensemble. Avec trois prestataires, chacun optimise sa partie et personne ne regarde le résultat final : vos clients. Avec moi, vous avez une seule stratégie, un seul contact et des outils déjà reliés entre eux.",
+  },
+  {
+    q: "Comment se passe le paiement ?",
+    a: "Pour une création (site, tunnel, audit) : 50 % à la commande pour lancer le projet, 50 % à la livraison une fois le travail validé par vous. Les formules mensuelles (référencement, maintenance) se règlent chaque mois. Paiement par Mobile Money ou par virement.",
   },
   {
     q: "Et après la mise en ligne ?",

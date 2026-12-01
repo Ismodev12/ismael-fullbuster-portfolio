@@ -9,9 +9,8 @@ const root = join(dirname(fileURLToPath(import.meta.url)), "..", "public", "asse
 const cdn = (photo) => `https://images.unsplash.com/${photo}?fm=jpg&q=80&w=1600&fit=crop`;
 
 // [fichier local, adresse directe, page de la photo]
-const images = [
-  ["hero/batista-hero.jpg", "https://unsplash.com/photos/HA-0i0E7sq4/download?force=true&w=1920", "HA-0i0E7sq4"],
-];
+// Aucune photo à télécharger : les portraits et captures sont déjà dans le projet.
+const images = [];
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 

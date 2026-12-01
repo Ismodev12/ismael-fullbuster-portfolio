@@ -16,7 +16,6 @@ export const skillGroups = [
     { name: "React.js", icon: icon("react") },
     { name: "Tailwind CSS", icon: icon("tailwindcss") },
     { name: "JavaScript", icon: icon("javascript") },
-    { name: "TypeScript", icon: icon("typescript"), note: "en apprentissage" },
     { name: "HTML5", icon: icon("html5") },
     { name: "CSS3", icon: icon("css") },
     { name: "Design responsive", icon: icon("responsive") },
@@ -29,7 +28,14 @@ export const skillGroups = [
     { name: "Intégration d’API", icon: icon("api-integration") },
     { name: "MySQL", icon: icon("mysql") },
   ]},
-  { n: "03", title: "Outils", items: [
+  { n: "03", title: "Vente & visibilité", items: [
+    { name: "Systeme.io", icon: icon("funnel") },
+    { name: "E-mails automatisés", icon: icon("email-automation") },
+    { name: "Google Search Console", icon: icon("search-console") },
+    { name: "Fiche Google Business", icon: icon("google-business") },
+    { name: "Google Analytics", icon: icon("analytics") },
+  ]},
+  { n: "04", title: "Outils", items: [
     { name: "Git", icon: icon("git") },
     { name: "GitHub", icon: icon("github") },
     { name: "Figma", icon: icon("figma") },
