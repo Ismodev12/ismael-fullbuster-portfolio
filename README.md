@@ -1,37 +1,45 @@
-# Portfolio — Batista Segla
+# Ismael Fullbuster, portfolio
 
-React.js + Tailwind CSS (Vite). Front-end uniquement.
+Le site d'Ismael Fullbuster, développeur web basé au Bénin. Il présente ses services : création de sites web et d'applications, tunnels de vente Systeme.io et référencement Google, avec ses réalisations, ses tarifs en FCFA et en euros, et un formulaire de demande de devis.
+
+Réalisé avec React, Tailwind CSS et Vite.
 
 ## Démarrer
 
 ```bash
-npm install     # installe les dépendances ET télécharge les photos (Unsplash)
-npm run dev     # http://localhost:5173
-npm run build   # version de production dans dist/
+npm install     # installe les dépendances
+npm run dev     # lance le site en local sur http://localhost:5173
+npm run build   # crée la version de production dans dist/
 ```
-
-Si les photos n'ont pas été téléchargées (pas de connexion) : `npm run images`.
 
 ## Personnaliser
 
 | Quoi | Où |
 | --- | --- |
-| Nom, e-mail, liens, stats, about, process | `src/data/site.js` |
-| Projets (textes, image, lien, composition) | `src/data/projects.js` |
+| Nom, e-mail, WhatsApp, liens, chiffres clés, à propos, méthode | `src/data/site.js` |
+| Services | `src/data/services.js` |
+| Tarifs, formules, options, paiement et avis clients | `src/data/sales.js` |
+| Projets (textes, image, lien, bénéfices) | `src/data/projects.js` |
+| FAQ, section « Le vrai sujet », offre d'audit | `src/data/clientContent.js` |
 | Compétences et icônes | `src/data/skills.js` |
-| Équipe (noms, postes, photos) | `src/data/team.js` + `public/assets/images/team/` |
-| Couleurs (3) et typographie | `tailwind.config.js` |
+| Équipe (noms, postes, photos) | `src/data/team.js` et `public/assets/images/team/` |
+| Couleurs et typographie | `tailwind.config.js` |
+
+## Formulaires
+
+Les demandes de devis et d'audit sont envoyées directement par e-mail grâce à [Web3Forms](https://web3forms.com).
+Créez une clé gratuite, puis collez-la dans `src/data/site.js`, à la ligne `leads.accessKey`.
+Sans clé, le formulaire ouvre simplement la messagerie du visiteur.
 
 ## Images
 
-Remplacez simplement les fichiers en gardant le même nom :
+Remplacez les fichiers en gardant le même nom :
 
 ```
 public/assets/images/hero/ismael-hero.webp       (portrait détouré, fond transparent)
 public/assets/images/about/ismael-about.jpg
 public/assets/images/projects/*.jpg              (une capture par projet, voir src/data/projects.js)
-public/assets/icons/*.svg                        (Simple Icons + Lucide)
+public/assets/icons/*.svg                        (Simple Icons et Lucide)
 ```
 
-Les images sont affichées en noir & blanc pour respecter la palette ; retirez `grayscale`
-dans `src/components/ui.jsx` (composant `Media`) pour les afficher en couleur.
+Les images sont affichées en noir et blanc pour respecter la palette. Pour les afficher en couleur, retirez `grayscale` dans `src/components/ui.jsx` (composant `Media`).
