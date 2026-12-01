@@ -41,4 +41,10 @@ export const projects = [
     description: "Un site sobre et élégant pour Stellion Avocats, cabinet boutique en droit de la concurrence et de la distribution.",
     image: "/assets/images/projects/stellion-avocats.jpg", position: "object-[82%_50%]", stack, link: "https://www.stellion-avocats.fr/",
   },
+  {
+    n: "07", name: "Prestige Immobilier", wins: ["Recherche de biens par ville ou code postal", "Fiches biens claires : prix, surface, pièces", "Blog de conseils pour le référencement"], type: "Agence immobilière · projet démo", layout: "right",
+    tagline: "Site d’agence immobilière haut de gamme, réalisé avec WordPress.",
+    description: "Un site complet pour une agence immobilière à Paris et sur la Côte d’Azur : biens d’exception, services, équipe, quartiers, blog et formulaire de contact qualifié. Projet de démonstration réalisé avec WordPress.",
+    image: "/assets/images/projects/prestige-immobilier.jpg", position: "object-left", stack: ["WordPress"], link: "https://prestige-immobilierr.netlify.app/",
+  },
 ];

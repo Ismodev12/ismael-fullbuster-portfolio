@@ -45,7 +45,7 @@ export default function Projects() {
           <h2 className="mt-8 font-display text-mega font-bold">Projets<br /><span className="lg:pl-[14%]">sélec<span className="text-accent">tionnés</span></span></h2>
         </Reveal>
         <Reveal delay={120} className="font-display text-xl leading-snug text-mist sm:text-2xl lg:col-span-4 lg:pb-4">
-          Des sites en ligne, conçus pour de vrais clients. Faites défiler : chaque projet vient se poser sur le précédent.
+          Des sites en ligne, pensés pour attirer des clients. Faites défiler : chaque projet vient se poser sur le précédent.
         </Reveal>
       </div>
 

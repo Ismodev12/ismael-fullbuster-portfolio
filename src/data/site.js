@@ -29,7 +29,7 @@ export const navLinks = [
 ];
 
 export const stats = [
-  { value: "06", label: "Sites livrés et en ligne" },
+  { value: "07", label: "Sites conçus et en ligne" },
   { value: "02", label: "Continents : Europe et Afrique" },
   { value: "48h", label: "Pour vous répondre" },
   { value: "100%", label: "Du site à votre nom" },
