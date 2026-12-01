@@ -13,7 +13,7 @@ export const site = {
   visitNotification: { accessKey: "" },
   // Réception directe des demandes (formulaire de contact + audit gratuit), via Web3Forms aussi.
   // Même clé que ci-dessus possible. Clé vide = le formulaire ouvre la messagerie du visiteur (moins fiable).
-  leads: { accessKey: "" },
+  leads: { accessKey: "a79a743c-4469-4c19-9d20-b5ef8a7779ae" },
   images: {
     // Portrait détouré (fond transparent : PNG ou WebP).
     hero: "/assets/images/hero/ismael-hero.webp",
