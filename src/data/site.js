@@ -30,13 +30,13 @@ export const navLinks = [
 
 export const stats = [
   { value: "06", label: "Sites livrés et en ligne" },
-  { value: "02", label: "Pays : France et Bénin" },
+  { value: "02", label: "Continents : Europe et Afrique" },
   { value: "48h", label: "Pour vous répondre" },
   { value: "100%", label: "Du site à votre nom" },
 ];
 
 export const aboutFacts = [
-  { label: "Basé au", value: "Bénin · clients en France et en Afrique" },
+  { label: "Travail", value: "À distance · clients en France, en Europe et en Afrique" },
   { label: "Ce que je fais", value: "Sites, tunnels de vente et référencement" },
   { label: "Mon objectif", value: "Transformer vos visiteurs en clients" },
   { label: "Approche", value: "Simple · Utile · Mesurable" },

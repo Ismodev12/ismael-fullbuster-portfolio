@@ -1,6 +1,6 @@
 # Ismael Fullbuster, portfolio
 
-Le site d'Ismael Fullbuster, développeur web basé au Bénin. Il présente ses services : création de sites web et d'applications, tunnels de vente Systeme.io et référencement Google, avec ses réalisations, ses tarifs en FCFA et en euros, et un formulaire de demande de devis.
+Le site d'Ismael Fullbuster, développeur web qui travaille à distance pour des clients en France, en Europe et en Afrique. Il présente ses services : création de sites web et d'applications, tunnels de vente Systeme.io et référencement Google, avec ses réalisations, ses tarifs en FCFA et en euros, et un formulaire de demande de devis.
 
 Réalisé avec React, Tailwind CSS et Vite.
 
